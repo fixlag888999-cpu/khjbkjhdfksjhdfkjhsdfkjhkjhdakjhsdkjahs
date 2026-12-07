@@ -1,0 +1,6 @@
+{
+  "name": "playgta5 Launcher",
+  "description": "Node.js mirror server and local launcher migrated from shadany7824/playgta5.git.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

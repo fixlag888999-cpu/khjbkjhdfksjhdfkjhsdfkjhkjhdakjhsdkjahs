@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@keyframes electricZoomPulse {
+  0%, 100% {
+    transform: scale(0.94);
+    filter: drop-shadow(0 0 10px rgba(34, 211, 238, 0.5));
+  }
+  50% {
+    transform: scale(1.06);
+    filter: drop-shadow(0 0 18px rgba(250, 204, 21, 0.75));
+  }
+}
+
+@keyframes prizeFadeNotice {
+  0%, 10% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  20%, 72% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  84%, 100% {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+
+@keyframes wordPop {
+  0% {
+    opacity: 0.4;
+    transform: scale(0.9) translateY(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-electric-zoom {
+  animation: electricZoomPulse 3.2s ease-in-out infinite;
+  transform-origin: right center;
+}
+
+.animate-prize-notice {
+  animation: prizeFadeNotice 6.2s ease-in-out infinite;
+}
+
+.animate-word-pop {
+  animation: wordPop 0.14s ease-out forwards;
+}
